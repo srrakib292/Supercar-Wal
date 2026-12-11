@@ -1,14 +1,5 @@
 [
   {
-    "id": "pink",
-    "name": "Pink",
-    "icon": "💖",
-    "imageUrl": "https://images.unsplash.com/photo-1508746829417-e6f548d8d6ed?w=800&auto=format&fit=crop&q=80",
-    "order": 6,
-    "visible": true,
-    "wallpapersCount": 96
-  },
-  {
     "id": "food",
     "name": "Food",
     "icon": "🧁",
