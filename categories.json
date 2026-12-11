@@ -1,14 +1,5 @@
 [
   {
-    "id": "food",
-    "name": "Food",
-    "icon": "🧁",
-    "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&auto=format&fit=crop&q=80",
-    "order": 7,
-    "visible": true,
-    "wallpapersCount": 64
-  },
-  {
     "id": "love",
     "name": "Love",
     "icon": "💌",
