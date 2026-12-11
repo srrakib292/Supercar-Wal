@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "id": "car-vol-1",
+    "name": "Car Vol-1",
+    "icon": "🌸",
+    "imageUrl": "https://raw.githubusercontent.com/srrakib292/Supercar-Wal/main/images/categories/car-vol-1.jpg",
+    "order": 1,
+    "visible": true,
+    "wallpapersCount": 0
+  }
+]
