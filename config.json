@@ -1,11 +1,11 @@
 {
-  "version": 1,
+  "version": 2,
   "app": {
-    "appName": "Girly Wallpaper",
+    "appName": "Supercar Wallpapers 4K",
     "maintenance": false,
     "forceUpdate": false,
     "minVersionCode": 1,
-    "updateUrl": "https://play.google.com/store/apps/details?id=com.nilasharafi.girlywallpaper",
+    "updateUrl": "https://play.google.com/store/apps/details?id=com.nilasharafi.supercarwallpaper",
     "privacyPolicyUrl": "https://github.com/privacy",
     "message": ""
   },
@@ -35,7 +35,7 @@
     "native": {
       "enabled": true,
       "unitId": "ca-app-pub-3940256099942544/2247696110",
-      "everyNItems": 9
+      "everyNItems": 15
     }
   },
   "premium": {
